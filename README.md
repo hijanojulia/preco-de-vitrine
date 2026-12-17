@@ -1,4 +1,4 @@
-# Pricing & Benchmarking
+# Preço de Vitrine
 
 
 ![Índice de competitividade por faixa de preço, dados simulados](imagem-ic.png)
@@ -13,10 +13,10 @@ Preço não é número isolado: é posição relativa. Este projeto mede essa po
 
 ## Método
 
-1. **Coleta e pareamento** — mesmo produto/modelo entre lojas, com validação manual dos pares
-2. **Índice de competitividade (IC)** — preço próprio dividido pela mediana dos concorrentes
-3. **Leitura por faixa** — gaps de sortimento e de preço por faixa e persona
-4. **Recomendação** — onde ajustar, onde segurar e onde o problema não é preço, é sortimento
+1. **Coleta e pareamento** . mesmo produto/modelo entre lojas, com validação manual dos pares
+2. **Índice de competitividade (IC)** . preço próprio dividido pela mediana dos concorrentes
+3. **Leitura por faixa** . gaps de sortimento e de preço por faixa e persona
+4. **Recomendação** . onde ajustar, onde segurar e onde o problema não é preço, é sortimento
 
 ## Exemplo de consulta (índice de competitividade)
 
@@ -38,11 +38,11 @@ ORDER BY indice_competitividade DESC;
 
 ## O que este projeto demonstra
 
-Pricing · benchmarking · SQL · análise de faixas de preço · sortimento · recomendação orientada a dados
+Pricing · comparação de preços · SQL · análise de faixas de preço · sortimento · recomendação orientada a dados
 
 ## Evidência (base simulada deste repositório)
 
-Base: `dados-simulados.csv` — 40 produtos pareados. Consultas em `consultas.sql`.
+Base: `dados-simulados.csv` . 40 produtos pareados. Consultas em `consultas.sql`.
 
 | Faixa | IC mediano | Leitura |
 |---|---|---|
@@ -51,7 +51,7 @@ Base: `dados-simulados.csv` — 40 produtos pareados. Consultas em `consultas.sq
 | R$ 1k–2k | 1,038 | acima do mercado |
 | R$ 2k–4k | 1,016 | em linha |
 
-**Insight:** 50% dos produtos estão acima de 1,02, concentrados nas faixas intermediárias — é ali que preço provavelmente está custando share. Na faixa de entrada, estamos competitivos: segurar e usar como porta de entrada.
+**Insight:** 50% dos produtos estão acima de 1,02, concentrados nas faixas intermediárias . é ali que preço provavelmente está custando share. Na faixa de entrada, estamos competitivos: segurar e usar como porta de entrada.
 
 **Limitação:** pareamento simulado; em produção, cada par produto/modelo precisa de validação e a mediana exige número mínimo de concorrentes.
 
